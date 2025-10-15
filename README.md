@@ -1,8 +1,8 @@
+<img src="badge.svg" alt="Consent-Free Web Browsing Badge" width="200" height="200"/>
+
 # Consent-Free Web Browsing
 
-## What It Means
-
-Consent-Free Web Browsing is
+## What It Is
 
 **Practically:**
 * You are enjoying a website without consent-popups
@@ -22,7 +22,7 @@ Embed the Consent-Free Web Browsing Badge on your website. Signal web ethics.
 
 ### Option 1: Download and Host
 
-1. Download the badge SVG from this repository: `[badge.svg](https://cdn.jsdelivr.net/gh/unfresco/consent-free-web-browsing@main/badge.svg)`
+1. Download the badge: [badge.svg](https://cdn.jsdelivr.net/gh/unfresco/consent-free-web-browsing@main/badge.svg)
 2. Upload it to your website
 3. Add it to your HTML:
 ```html
